@@ -8,7 +8,7 @@ All three tools were reconciled to the same numbers.
 
 ### Sales Overview
 
-![Sales Overview](screenshots/sales_overview.png)
+![Sales Overview](screenshots/Screenshot 2026-12-16 154240.png)
 
 ### Product Performance
 
