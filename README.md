@@ -6,19 +6,18 @@ All three tools were reconciled to the same numbers.
 
 ## Dashboard Preview
 
-### Sales Overview
 
+### 1. Sales Overview
 
+![Sales Overview](screenshots/sales_overview.png)
 
-### Product Performance
+### 2. Product Performance
 
+![Product Performance](screenshots/product_performance.png)
 
+### 3. Customer & Market
 
-### Customer & Market
-
-
-
-## 1. Business Questions
+![Customer & Market](screenshots/customer_market.png)
 
 - How does sales value change month by month, and when are the peaks?
 - Which countries and products contribute the most?
