@@ -4,20 +4,20 @@ An end-to-end analysis of a UK online gift retailer's transactions (December 200
 
 All three tools were reconciled to the same numbers.
 
-## Dashboard Preview
+## Dashboard Pages
 
 
 ### 1. Sales Overview
 
-![Sales Overview](screenshots/sales_overview.png)
+![Sales Overview](screenshots/Sales%20Overview.png)
 
 ### 2. Product Performance
 
-![Product Performance](screenshots/product_performance.png)
+![Product Performance](screenshots/Product%20Performance.png)
 
 ### 3. Customer & Market
 
-![Customer & Market](screenshots/customer_market.png)
+![Customer & Market](screenshots/Customer%20%26%20Market%20Analysis.png)
 
 - How does sales value change month by month, and when are the peaks?
 - Which countries and products contribute the most?
