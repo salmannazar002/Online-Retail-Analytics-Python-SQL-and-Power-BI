@@ -190,7 +190,4 @@ online-retail-analytics/
 
 Aspiring Data Analyst
 
-LinkedIn: [www.linkedin.com/in/salmaannazarL]
-Aspiring Data Analyst
-
-LinkedIn: [Your LinkedIn Profile URL]
+LinkedIn: [https://www.linkedin.com/in/salmaannazarL]
