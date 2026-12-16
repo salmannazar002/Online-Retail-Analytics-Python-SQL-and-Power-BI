@@ -8,15 +8,15 @@ All three tools were reconciled to the same numbers.
 
 ### Sales Overview
 
-![Sales Overview](screenshots/Screenshot 2026-12-16 154240.png)
+
 
 ### Product Performance
 
-![Product Performance](screenshots/product_performance.png)
+
 
 ### Customer & Market
 
-![Customer & Market](screenshots/customer_market.png)
+
 
 ## 1. Business Questions
 
@@ -53,17 +53,17 @@ Cleaning decisions:
 
 ## 4. Metric Definitions
 
-| Metric | Definition |
-|---|---|
-| Sale Line | Invoice does not start with C or A; quantity and price are positive; stock code is not an excluded non-product code or gift voucher. |
-| Gross Sales | Sum of Quantity × Price on eligible sale lines. |
-| Returns Value | Value of credit lines on C invoices, using the same exclusions, displayed as a positive number. |
-| Net Sales | Gross Sales minus Returns Value. |
-| Return Rate | Returns Value / Gross Sales. |
-| Sales Invoices | Distinct invoices with at least one sale line. |
-| Identifiable Customers | Distinct Customer IDs on sale lines; blank IDs are excluded. |
-| Average Order Value | Gross Sales / Sales Invoices. |
-| Repeat Customers | Identifiable customers with two or more sales invoices. |
+| Metric                 | Definition                                                                                                                           |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Sale Line              | Invoice does not start with C or A; quantity and price are positive; stock code is not an excluded non-product code or gift voucher. |
+| Gross Sales            | Sum of Quantity × Price on eligible sale lines.                                                                                      |
+| Returns Value          | Value of credit lines on C invoices, using the same exclusions, displayed as a positive number.                                      |
+| Net Sales              | Gross Sales minus Returns Value.                                                                                                     |
+| Return Rate            | Returns Value / Gross Sales.                                                                                                         |
+| Sales Invoices         | Distinct invoices with at least one sale line.                                                                                       |
+| Identifiable Customers | Distinct Customer IDs on sale lines; blank IDs are excluded.                                                                         |
+| Average Order Value    | Gross Sales / Sales Invoices.                                                                                                        |
+| Repeat Customers       | Identifiable customers with two or more sales invoices.                                                                              |
 
 Excluded stock codes: POST, DOT, M, BANK CHARGES, ADJUST, ADJUST2, AMAZONFEE, C2, D, S, B, CRUK, TEST001 and TEST002, along with gift vouchers (`gift...`).
 
@@ -71,16 +71,16 @@ Negative quantities on invoices that do not start with C (such as stock write-of
 
 ## 5. Headline Numbers
 
-| Metric | Value |
-|---|---:|
-| Gross Sales | £19,146,281.72 |
-| Returns Value | £543,661.80 |
-| Net Sales | £18,602,619.92 |
-| Return Rate | 2.84% |
-| Sales Invoices | 38,975 |
-| Identifiable Customers | 5,834 |
-| Average Order Value | £491.25 |
-| Units Sold | 10,936,298 |
+| Metric                 |          Value |
+| ---------------------- | -------------: |
+| Gross Sales            | £19,146,281.72 |
+| Returns Value          |    £543,661.80 |
+| Net Sales              | £18,602,619.92 |
+| Return Rate            |          2.84% |
+| Sales Invoices         |         38,975 |
+| Identifiable Customers |          5,834 |
+| Average Order Value    |        £491.25 |
+| Units Sold             |     10,936,298 |
 
 These figures match across Python, SQL and Power BI.
 
@@ -186,8 +186,8 @@ online-retail-analytics/
 
 ## 13. About
 
-**[Salman N]**
+**[Salmaan Nazar]**
 
 Aspiring Data Analyst
 
-LinkedIn: [https://www.linkedin.com/in/salmaannazarL]
+LinkedIn: [www.linkedin.com/in/salmaannazar/]
