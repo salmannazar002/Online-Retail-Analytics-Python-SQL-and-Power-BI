@@ -4,7 +4,7 @@ An end-to-end analysis of a UK online gift retailer's transactions (December 200
 
 All three tools were reconciled to the same numbers.
 
-## Dashboard Pages
+## Dashboard Preview
 
 
 ### 1. Sales Overview
@@ -18,6 +18,8 @@ All three tools were reconciled to the same numbers.
 ### 3. Customer & Market
 
 ![Customer & Market](screenshots/Customer%20%26%20Market%20Analysis.png)
+
+## 1. Business Questions
 
 - How does sales value change month by month, and when are the peaks?
 - Which countries and products contribute the most?
@@ -82,6 +84,13 @@ Negative quantities on invoices that do not start with C (such as stock write-of
 | Units Sold             |     10,936,298 |
 
 These figures match across Python, SQL and Power BI.
+
+| Metric | Python | SQL | Power BI |
+|---|---|---|---|
+| Rows after cleaning | 1,014,425 | 1,014,425 | 1,014,425 |
+| Gross Sales | £19,146,281.72 | (your Q2 total) | £19,146,281.72 |
+| Sales Invoices | 38,975 | (Q5a) | 38,975 |
+| Identifiable Customers | 5,834 | (Q5a) | 5,834 |
 
 ## 6. Key Business Findings
 
@@ -154,17 +163,17 @@ The Power BI dashboard contains three interactive pages.
 online-retail-analytics/
 ├── README.md
 ├── data/
-│   └── (raw workbook not included)
+│   └── README.md        (where to download the raw workbook)
 ├── python/
-│   └── [Python analysis notebook]
+│   └── online sales data.ipynb
 ├── sql/
-│   └── [Online Retail SQL analysis file]
+│   └── online Retail analysis project.sql
 ├── powerbi/
-│   └── [Final Power BI dashboard]
+│   └── Online_Retail_Analysis_Dashboard.pbix
 └── screenshots/
-    ├── sales_overview.png
-    ├── product_performance.png
-    └── customer_market.png
+    ├── Sales Overview.png
+    ├── Product Performance.png
+    └── Customer & Market Analysis.png
 ```
 
 ## 11. How to Reproduce
@@ -185,8 +194,8 @@ online-retail-analytics/
 
 ## 13. About
 
-**[Salmaan Nazar]**
+## 13. About
 
-Aspiring Data Analyst
+**Salmaan Nazar**, Aspiring Data Analyst
 
-LinkedIn: [www.linkedin.com/in/salmaannazar/]
+LinkedIn: [linkedin.com/in/salmaannazar](https://www.linkedin.com/in/salmaannazar/)
